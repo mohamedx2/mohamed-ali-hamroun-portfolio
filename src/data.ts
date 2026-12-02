@@ -174,6 +174,28 @@ export const education = [
   }
 ];
 
+// Teaching & training moments with a short vertical reel (9:16 video).
+export const reels = [
+  {
+    id: 'digital-minds',
+    kind: 'Trainer',
+    title: 'React.js Trainer — Digital Minds Workshop',
+    date: 'February 2026',
+    detail:
+      'Led an advanced React.js session on component composition, performance optimization and production-grade frontend development.',
+    video: '/AQN349P0g9fTYqNvjWuKgQyFPUtlcUv5NB8LRkw1fgscBNgyeB2nxOhVCXIeM1Zkuh7VnQY9C2Odu5faFVQy3LfM2gL6nQRzOBC-Dug.mp4'
+  },
+  {
+    id: 'mern',
+    kind: 'Training',
+    title: 'Web Development with the MERN Stack',
+    date: 'April 2025',
+    detail:
+      'Practical full-stack training with MongoDB, Express.js, React.js and Node.js — including authentication flows and production deployment.',
+    video: '/VID-20250503-WA0008(2).mp4'
+  }
+];
+
 export const recognition = [
   {
     kind: 'Leadership',
@@ -188,18 +210,9 @@ export const recognition = [
   },
   {
     kind: 'Trainer',
-    title: 'Digital Minds Workshop — React.js Trainer',
-    detail: 'February 2026'
-  },
-  {
-    kind: 'Trainer',
     title: 'HackMingle 3 (ISIMA) — Introduction to React.js',
-    detail: 'December 2025'
-  },
-  {
-    kind: 'Training',
-    title: 'Web Development with the MERN Stack',
-    detail: 'April 2025'
+    detail:
+      'December 2025 · Hands-on workshop on component architecture, state management, hooks and modern frontend patterns.'
   }
 ];
 

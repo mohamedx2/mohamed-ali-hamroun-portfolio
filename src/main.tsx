@@ -1,6 +1,7 @@
 import { render, useState } from 'baraqex';
 import './styles.css';
 import { GoPlayground } from './GoPlayground';
+import { Reels } from './Reels';
 import {
   asset,
   profile,
@@ -306,6 +307,9 @@ function Wins() {
           </li>
         ))}
       </ol>
+
+      <h3 className="mono dim sub reels-head">Teaching & training</h3>
+      <Reels />
 
       <div className="recognition">
         {recognition.map((r) => (
