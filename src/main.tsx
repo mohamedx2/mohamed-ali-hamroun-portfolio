@@ -25,11 +25,8 @@ const NAV = [
 ];
 
 function Arrow() {
-  return (
-    <svg className="arrow" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
-      <path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-    </svg>
-  );
+  // CSS-masked icon (see .arrow) — inline SVG doesn't render under Baraqex.
+  return <span className="arrow" aria-hidden="true" />;
 }
 
 function SectionHead({ index, title, kicker }: { index: string; title: string; kicker?: string }) {
@@ -42,15 +39,23 @@ function SectionHead({ index, title, kicker }: { index: string; title: string; k
   );
 }
 
+/* Monogram: an "M" stroke with a terminal cursor, on an amber tile (public/favicon.svg).
+   Rendered as <img> because Baraqex creates <svg> in the HTML namespace, so inline SVG doesn't draw. */
+function Logo() {
+  return <img className="logo" src="/favicon.svg" alt="" width="32" height="32" />;
+}
+
 /* ───────────────────────── Nav ───────────────────────── */
 function Nav() {
   const [open, setOpen] = useState(false);
   return (
     <nav className="nav">
       <div className="nav-inner">
-        <a href="#top" className="brand mono" onClick={() => setOpen(false)}>
-          <span className="brand-dot" />
-          mah<span className="dim">.dev</span>
+        <a href="#top" className="brand" aria-label="Mohamed Ali Hamroun — home" onClick={() => setOpen(false)}>
+          <Logo />
+          <span className="brand-name">
+            Mohamed Ali <span className="brand-last">Hamroun</span>
+          </span>
         </a>
         <button
           className="menu-btn mono"
